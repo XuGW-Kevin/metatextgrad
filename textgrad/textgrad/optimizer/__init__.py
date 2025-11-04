@@ -1,0 +1,2 @@
+from .optimizer import TextualGradientDescent, Optimizer, TextualGradientDescentwithMomentum, PipelineOptimizer
+TGD = TextualGradientDescent
